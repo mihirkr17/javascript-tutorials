@@ -1,4 +1,13 @@
 {
-    "liveServer.settings.port": 5501,
-    "git.ignoreLimitWarning": true
+  "liveServer.settings.port": 5501,
+  "git.ignoreLimitWarning": true,
+  "task.allowAutomaticTasks": true,
+  "debug.openDebug": "neverOpen",
+  "terminal.integrated.inheritEnv": false,
+  "tasks": {
+    "label": "lint on open",
+    "type": "shell",
+    "command": "npm run lint",
+    "runOn": "folderOpen"
+  }
 }
